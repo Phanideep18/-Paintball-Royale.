@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paintball Royale - Kid Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="health-container">
+            <div id="health-bar"></div>
+        </div>
+        <div id="stats">
+            Time: <span id="timer">0:00</span><br>
+            Players Alive: <span id="alive-count">50</span><br>
+            Tags: <span id="kill-count">0</span>
+        </div>
+        <div id="weapon-display">
+            Weapon: <span id="weapon-name">Blaster</span><br>
+            Armor: <span id="armor-val">0</span>%
+        </div>
+    </div>
+    <div id="victory-screen" class="hidden">
+        <h1>WINNER WINNER</h1>
+        <h2>PAINTBALL DINNER!</h2>
+        <div id="victory-stats"></div>
+        <button onclick="location.reload()">PLAY AGAIN</button>
+    </div>
+    <div id="kill-feed"></div>
+    <div id="minimap-container">
+        <canvas id="minimap"></canvas>
+    </div>
+    <div id="start-screen">
+        <h1>PAINTBALL ROYALE</h1>
+        <p>A Kid-Friendly Battle Royale</p>
+        <div class="controls-hint">
+            <p><strong>WASD</strong> to Move</p>
+            <p><strong>Mouse</strong> to Aim & Shoot</p>
+            <p><strong>Right Click</strong> to Zoom</p>
+        </div>
+        <button id="start-button">START MATCH</button>
+    </div>
+    <div id="overlay" class="hidden">
+        <h1 id="overlay-title">GAME OVER</h1>
+        <p id="overlay-subtitle">Press R to Restart</p>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
